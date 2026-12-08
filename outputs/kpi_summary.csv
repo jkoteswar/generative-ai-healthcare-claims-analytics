@@ -1,0 +1,2 @@
+total_claims,paid_claims,denied_claims,pending_claims,denial_rate_percent,total_billed_amount,total_paid_amount,average_paid_claim,average_processing_days,denied_billed_amount
+6000,4788,809,403,13.48,11637070.57,5913175.49,1235.0,20.27,1524004.51

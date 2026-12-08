@@ -1,0 +1,6 @@
+- Analyzed 6,000 synthetic healthcare claims; overall denial rate is 13.48%.
+- Missing Prior Authorization is the leading denial reason with 245 denied claims (30.28% of all denials).
+- Laboratory providers have the highest denial rate at 18.72%.
+- Florida has the highest paid amount at $1,201,943.28.
+- Average claim processing time is 20.27 days.
+- Denied claims represent $1,524,004.51 in billed amount, highlighting revenue-recovery opportunity.

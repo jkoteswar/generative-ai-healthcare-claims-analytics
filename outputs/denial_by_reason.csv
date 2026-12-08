@@ -1,0 +1,7 @@
+denial_reason,denied_claims,denied_billed_amount,share_of_denials_percent
+Missing Prior Authorization,245,480359.44,30.28
+Incomplete Documentation,191,456807.07,23.61
+Coding Error,145,253767.79,17.92
+Duplicate Claim,86,133223.2,10.63
+Eligibility Issue,85,133061.05,10.51
+Medical Necessity,57,66785.96,7.05

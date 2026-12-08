@@ -1,0 +1,12 @@
+{
+  "total_claims": 6000,
+  "paid_claims": 4788,
+  "denied_claims": 809,
+  "pending_claims": 403,
+  "denial_rate_percent": 13.48,
+  "total_billed_amount": 11637070.57,
+  "total_paid_amount": 5913175.49,
+  "average_paid_claim": 1235.0,
+  "average_processing_days": 20.27,
+  "denied_billed_amount": 1524004.51
+}
